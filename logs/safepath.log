@@ -1,0 +1,244 @@
+2026-04-20T00:00:47 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:00:52 | INFO     | safepath.main                  | ============================================================
+2026-04-20T00:00:52 | INFO     | safepath.main                  |   SafePath AI  v1.0.0  starting up
+2026-04-20T00:00:52 | INFO     | safepath.main                  | ============================================================
+2026-04-20T00:00:52 | INFO     | safepath.database.manager      | Database initialised at C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\database\safepath.db
+2026-04-20T00:00:52 | INFO     | safepath.alerts.system         | AlertSystem started.
+2026-04-20T00:00:52 | INFO     | safepath.camera.capture        | CameraCapture starting (source=0, 1280x720 @ 30fps)
+2026-04-20T00:00:52 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:00:52 | WARNING  | safepath.gps.module            | GPS running in SIMULATION mode (no serial hardware).
+2026-04-20T00:00:52 | INFO     | safepath.utils.health_monitor  | HealthMonitor started (interval=5s)
+2026-04-20T00:00:52 | INFO     | safepath.dashboard.app         | Dashboard starting on http://0.0.0.0:5000
+2026-04-20T00:00:52 | INFO     | safepath.main                  | Dashboard thread started → http://0.0.0.0:5000
+2026-04-20T00:00:52 | INFO     | safepath.main                  | Pipeline loop started. Access dashboard at http://0.0.0.0:5000
+2026-04-20T00:00:53 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 87.0% (6453 MB used)
+2026-04-20T00:00:53 | WARNING  | safepath.utils.health_monitor  | [HEALTH] CRITICAL — Camera failure detected!
+2026-04-20T00:00:53 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 87.0% (6453 MB used)[0m
+2026-04-20T00:00:53 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HEALTH — Camera failure detected![0m
+2026-04-20T00:00:54 | INFO     | safepath.camera.capture        | Camera opened successfully.
+2026-04-20T00:00:54 | INFO     | safepath.alerts.system         | [93m[WARNING] LIGHTING — Night driving detected — poor visibility (lux=0.0, luminance=2.9). Activate headlights and reduce speed.[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 100 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 100 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 80 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 80 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 70 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 70 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 60 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 60 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 50 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 50 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 40 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 40 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 30 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 30 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 20 metres — CAUTION!
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 20 metres — CAUTION![0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 10 metres — CAUTION!
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Speed Breaker in 10 metres — CAUTION![0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 100 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 100 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [93m[WARNING] REFLECTIVITY — speed_breaker retro-reflectivity Poor (34%) — below IRC minimum.[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 80 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 80 metres[0m
+2026-04-20T00:00:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 70 metres
+2026-04-20T00:00:55 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 70 metres[0m
+2026-04-20T00:00:56 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 60 metres
+2026-04-20T00:00:56 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 60 metres[0m
+2026-04-20T00:00:56 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 50 metres
+2026-04-20T00:00:56 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 50 metres[0m
+2026-04-20T00:00:56 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 40 metres
+2026-04-20T00:00:56 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 40 metres[0m
+2026-04-20T00:00:56 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 30 metres
+2026-04-20T00:00:56 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 30 metres[0m
+2026-04-20T00:00:56 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 20 metres — CAUTION!
+2026-04-20T00:00:56 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 20 metres — CAUTION![0m
+2026-04-20T00:00:56 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 10 metres — CAUTION!
+2026-04-20T00:00:56 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Lane Marking in 10 metres — CAUTION![0m
+2026-04-20T00:00:59 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 90.1% (6686 MB used)
+2026-04-20T00:00:59 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 90.1% (6686 MB used)[0m
+2026-04-20T00:01:00 | INFO     | safepath.alerts.system         | [93m[WARNING] LIGHTING — Night driving detected — poor visibility (lux=0.0, luminance=5.5). Activate headlights and reduce speed.[0m
+2026-04-20T00:01:00 | INFO     | safepath.alerts.system         | [93m[WARNING] REFLECTIVITY — speed_breaker retro-reflectivity Poor (34%) — below IRC minimum.[0m
+2026-04-20T00:01:05 | INFO     | safepath.alerts.system         | [93m[WARNING] LIGHTING — Night driving detected — poor visibility (lux=0.0, luminance=5.5). Activate headlights and reduce speed.[0m
+2026-04-20T00:01:05 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 90.6% (6721 MB used)
+2026-04-20T00:01:05 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 90.6% (6721 MB used)[0m
+2026-04-20T00:01:06 | INFO     | safepath.alerts.system         | [93m[WARNING] REFLECTIVITY — speed_breaker retro-reflectivity Poor (34%) — below IRC minimum.[0m
+2026-04-20T00:01:10 | INFO     | safepath.alerts.system         | [93m[WARNING] LIGHTING — Night driving detected — poor visibility (lux=0.0, luminance=5.5). Activate headlights and reduce speed.[0m
+2026-04-20T00:01:11 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 90.2% (6691 MB used)
+2026-04-20T00:01:11 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 90.2% (6691 MB used)[0m
+2026-04-20T00:01:11 | INFO     | safepath.alerts.system         | [93m[WARNING] REFLECTIVITY — speed_breaker retro-reflectivity Poor (34%) — below IRC minimum.[0m
+2026-04-20T00:01:15 | INFO     | safepath.alerts.system         | [93m[WARNING] LIGHTING — Night driving detected — poor visibility (lux=0.0, luminance=5.5). Activate headlights and reduce speed.[0m
+2026-04-20T00:01:16 | INFO     | safepath.alerts.system         | [93m[WARNING] REFLECTIVITY — speed_breaker retro-reflectivity Poor (34%) — below IRC minimum.[0m
+2026-04-20T00:01:17 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 90.8% (6739 MB used)
+2026-04-20T00:01:17 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 90.8% (6739 MB used)[0m
+2026-04-20T00:01:20 | INFO     | safepath.alerts.system         | [93m[WARNING] LIGHTING — Night driving detected — poor visibility (lux=0.0, luminance=5.5). Activate headlights and reduce speed.[0m
+2026-04-20T00:01:21 | INFO     | safepath.alerts.system         | [93m[WARNING] REFLECTIVITY — speed_breaker retro-reflectivity Poor (34%) — below IRC minimum.[0m
+2026-04-20T00:01:23 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 90.4% (6708 MB used)
+2026-04-20T00:01:23 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 90.4% (6708 MB used)[0m
+2026-04-20T00:01:23 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 100 metres
+2026-04-20T00:01:23 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 100 metres[0m
+2026-04-20T00:01:24 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 80 metres
+2026-04-20T00:01:24 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 80 metres[0m
+2026-04-20T00:01:24 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 70 metres
+2026-04-20T00:01:24 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 70 metres[0m
+2026-04-20T00:01:24 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 60 metres
+2026-04-20T00:01:24 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 60 metres[0m
+2026-04-20T00:01:24 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 50 metres
+2026-04-20T00:01:24 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 50 metres[0m
+2026-04-20T00:01:24 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 40 metres
+2026-04-20T00:01:24 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 40 metres[0m
+2026-04-20T00:01:24 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 30 metres
+2026-04-20T00:01:24 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 30 metres[0m
+2026-04-20T00:01:24 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 20 metres — CAUTION!
+2026-04-20T00:01:24 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 20 metres — CAUTION![0m
+2026-04-20T00:01:24 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 10 metres — CAUTION!
+2026-04-20T00:01:24 | INFO     | safepath.alerts.system         | [91m[CRITICAL] HAZARD — Road Sign in 10 metres — CAUTION![0m
+2026-04-20T00:01:29 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 91.4% (6780 MB used)
+2026-04-20T00:01:29 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 91.4% (6780 MB used)[0m
+2026-04-20T00:01:35 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 90.5% (6715 MB used)
+2026-04-20T00:01:35 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 90.5% (6715 MB used)[0m
+2026-04-20T00:01:41 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 88.7% (6583 MB used)
+2026-04-20T00:01:41 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 88.7% (6583 MB used)[0m
+2026-04-20T00:01:47 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 91.2% (6764 MB used)
+2026-04-20T00:01:47 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 91.2% (6764 MB used)[0m
+2026-04-20T00:01:53 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 90.4% (6702 MB used)
+2026-04-20T00:01:53 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 90.4% (6702 MB used)[0m
+2026-04-20T00:01:59 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 91.9% (6816 MB used)
+2026-04-20T00:01:59 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 91.9% (6816 MB used)[0m
+2026-04-20T00:02:05 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 92.6% (6872 MB used)
+2026-04-20T00:02:05 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 92.6% (6872 MB used)[0m
+2026-04-20T00:02:11 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 92.7% (6875 MB used)
+2026-04-20T00:02:11 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 92.7% (6875 MB used)[0m
+2026-04-20T00:02:17 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 92.6% (6869 MB used)
+2026-04-20T00:02:17 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 92.6% (6869 MB used)[0m
+2026-04-20T00:02:17 | INFO     | safepath.alerts.system         | [93m[WARNING] LIGHTING — Night driving detected — poor visibility (lux=0.0, luminance=8.4). Activate headlights and reduce speed.[0m
+2026-04-20T00:02:18 | INFO     | safepath.alerts.system         | [93m[WARNING] REFLECTIVITY — speed_breaker retro-reflectivity Poor (34%) — below IRC minimum.[0m
+2026-04-20T00:02:22 | INFO     | safepath.alerts.system         | [93m[WARNING] LIGHTING — Night driving detected — poor visibility (lux=0.0, luminance=5.5). Activate headlights and reduce speed.[0m
+2026-04-20T00:02:23 | INFO     | safepath.alerts.system         | [93m[WARNING] REFLECTIVITY — speed_breaker retro-reflectivity Poor (34%) — below IRC minimum.[0m
+2026-04-20T00:02:23 | WARNING  | safepath.utils.health_monitor  | [HEALTH] WARNING — High RAM usage: 92.8% (6883 MB used)
+2026-04-20T00:02:23 | INFO     | safepath.alerts.system         | [93m[WARNING] HEALTH — High RAM usage: 92.8% (6883 MB used)[0m
+2026-04-20T00:02:27 | INFO     | safepath.main                  | Shutdown signal received (2). Stopping…
+2026-04-20T00:02:27 | INFO     | safepath.main                  | Pipeline loop exited.
+2026-04-20T00:02:27 | INFO     | safepath.main                  | Shutting down all subsystems…
+2026-04-20T00:02:27 | INFO     | safepath.main                  | SafePath AI shutdown complete.
+2026-04-20T00:02:27 | INFO     | safepath.gps.module            | GPS simulation stopped.
+2026-04-20T00:02:27 | INFO     | safepath.utils.health_monitor  | HealthMonitor stopped.
+2026-04-20T00:18:47 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:18:47 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:19:31 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:19:31 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:19:38 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:19:38 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:19:55 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:19:55 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:25:47 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:25:47 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:34:20 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:34:21 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:35:11 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:35:11 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:35:12 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 100 metres
+2026-04-20T00:35:12 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 100 metres
+2026-04-20T00:35:12 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 100 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 80 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 80 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 80 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 70 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 70 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 70 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 60 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 60 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 60 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 50 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 50 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 50 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 40 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 40 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 40 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 30 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 30 metres
+2026-04-20T00:35:13 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 30 metres
+2026-04-20T00:35:14 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 20 metres — CAUTION!
+2026-04-20T00:35:14 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 20 metres — CAUTION!
+2026-04-20T00:35:14 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 20 metres — CAUTION!
+2026-04-20T00:35:14 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 10 metres — CAUTION!
+2026-04-20T00:35:14 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 10 metres — CAUTION!
+2026-04-20T00:35:14 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 10 metres — CAUTION!
+2026-04-20T00:35:57 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T00:35:57 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 100 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 100 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 100 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 80 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 80 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 80 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 70 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 70 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 70 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 60 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 60 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 60 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 50 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 50 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 50 metres
+2026-04-20T00:35:58 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 40 metres
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 40 metres
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 40 metres
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 30 metres
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 30 metres
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 30 metres
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 20 metres — CAUTION!
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 20 metres — CAUTION!
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 20 metres — CAUTION!
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 10 metres — CAUTION!
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 10 metres — CAUTION!
+2026-04-20T00:35:59 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 10 metres — CAUTION!
+2026-04-20T19:49:30 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T19:49:31 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T19:49:37 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 100 metres
+2026-04-20T19:49:37 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 100 metres
+2026-04-20T19:49:37 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 80 metres
+2026-04-20T19:49:37 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 70 metres
+2026-04-20T19:49:37 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 60 metres
+2026-04-20T19:49:37 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 50 metres
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 40 metres
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 30 metres
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 20 metres — CAUTION!
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 10 metres — CAUTION!
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 100 metres
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 80 metres
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 70 metres
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 60 metres
+2026-04-20T19:49:38 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 50 metres
+2026-04-20T19:49:39 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 40 metres
+2026-04-20T19:49:39 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 30 metres
+2026-04-20T19:49:39 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 20 metres — CAUTION!
+2026-04-20T19:49:39 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 10 metres — CAUTION!
+2026-04-20T19:50:53 | INFO     | safepath                       | SafePath AI logging initialized → C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\logs\safepath.log
+2026-04-20T19:50:53 | WARNING  | safepath.ai_detection.detector | Model not found at 'C:\Users\HP\OneDrive\Desktop\nhai\SafepathAI\ai_detection\models\yolov8n.onnx' — using classical CV fallback.
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 100 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 100 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 80 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 80 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 70 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 60 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 70 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 50 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 40 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 60 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 30 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 20 metres — CAUTION!
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 50 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Road Sign in 10 metres — CAUTION!
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 40 metres
+2026-04-20T19:50:55 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 30 metres
+2026-04-20T19:50:56 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 20 metres — CAUTION!
+2026-04-20T19:50:56 | INFO     | safepath.distance.estimator    | ALERT: Lane Marking in 10 metres — CAUTION!
+2026-04-20T19:51:25 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 100 metres
+2026-04-20T19:51:25 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 80 metres
+2026-04-20T19:51:26 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 70 metres
+2026-04-20T19:51:26 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 60 metres
+2026-04-20T19:51:26 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 50 metres
+2026-04-20T19:51:26 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 40 metres
+2026-04-20T19:51:26 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 30 metres
+2026-04-20T19:51:26 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 20 metres — CAUTION!
+2026-04-20T19:51:26 | INFO     | safepath.distance.estimator    | ALERT: Speed Breaker in 10 metres — CAUTION!

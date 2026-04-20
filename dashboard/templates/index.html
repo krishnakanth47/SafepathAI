@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+        content="SafePath AI — Real-time road safety and retro-reflectivity monitoring dashboard for NHAI highways." />
+  <title>SafePath AI | Road Safety Monitor</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet" />
+
+  <!-- Socket.IO client -->
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+  <!-- ═══════════════════════════════════════ TOP NAV ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">🛣️</span>
+      <span class="brand-text">SafePath <span class="brand-accent">AI</span></span>
+      <span class="brand-sub">NHAI Road Safety Monitor</span>
+    </div>
+    <div class="nav-status">
+      <span class="status-dot" id="conn-dot"></span>
+      <span id="conn-label" class="status-label">Connecting…</span>
+    </div>
+    <div class="nav-time" id="nav-clock">--:--:--</div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ HERO STRIP ════════════════ -->
+  <section class="hero-strip">
+    <p class="hero-text">
+      AI-Powered Retro-Reflectivity Measurement &amp; Highway Hazard Detection
+    </p>
+    <p class="hero-version">v{{ version }}</p>
+  </section>
+
+  <!-- ═══════════════════════════════════════ KPI CARDS ════════════════ -->
+  <main class="container">
+    <section class="kpi-grid" id="kpi-section">
+
+      <!-- GPS -->
+      <div class="kpi-card" id="card-gps">
+        <div class="kpi-header">
+          <span class="kpi-icon">📍</span>
+          <span class="kpi-title">GPS Location</span>
+          <span class="kpi-badge" id="gps-badge">NO FIX</span>
+        </div>
+        <div class="kpi-value mono" id="gps-coords">0.000000°N, 0.000000°E</div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Speed</span>
+          <span class="kpi-data" id="gps-speed">0 km/h</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Satellites</span>
+          <span class="kpi-data" id="gps-sats">0</span>
+        </div>
+      </div>
+
+      <!-- Reflectivity -->
+      <div class="kpi-card" id="card-reflectivity">
+        <div class="kpi-header">
+          <span class="kpi-icon">🔆</span>
+          <span class="kpi-title">Retro-Reflectivity</span>
+          <span class="kpi-badge badge-good" id="ref-badge">—</span>
+        </div>
+        <div class="kpi-value" id="ref-value">—</div>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar" id="ref-bar"></div>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">IRC Compliant</span>
+          <span class="kpi-data" id="ref-irc">—</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Standard</span>
+          <span class="kpi-data">IRC 67 / IRC 35</span>
+        </div>
+      </div>
+
+      <!-- Lighting -->
+      <div class="kpi-card" id="card-lighting">
+        <div class="kpi-header">
+          <span class="kpi-icon">🌙</span>
+          <span class="kpi-title">Lighting Condition</span>
+          <span class="kpi-badge" id="light-badge">—</span>
+        </div>
+        <div class="kpi-value" id="light-cond">—</div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Lux (sensor)</span>
+          <span class="kpi-data" id="light-lux">—</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Luminance (frame)</span>
+          <span class="kpi-data" id="light-lum">—</span>
+        </div>
+      </div>
+
+      <!-- Detection -->
+      <div class="kpi-card" id="card-detection">
+        <div class="kpi-header">
+          <span class="kpi-icon">🎯</span>
+          <span class="kpi-title">Detection</span>
+          <span class="kpi-badge" id="det-badge">IDLE</span>
+        </div>
+        <div class="kpi-value" id="det-object">No object</div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Confidence</span>
+          <span class="kpi-data" id="det-conf">—</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Distance</span>
+          <span class="kpi-data" id="det-dist">—</span>
+        </div>
+      </div>
+
+      <!-- System Health -->
+      <div class="kpi-card" id="card-health">
+        <div class="kpi-header">
+          <span class="kpi-icon">💻</span>
+          <span class="kpi-title">System Health</span>
+          <span class="kpi-badge badge-good" id="health-badge">OK</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">CPU</span>
+          <span class="kpi-data" id="health-cpu">—</span>
+        </div>
+        <div class="mini-bar-wrap">
+          <div class="mini-bar" id="cpu-bar"></div>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">RAM</span>
+          <span class="kpi-data" id="health-ram">—</span>
+        </div>
+        <div class="mini-bar-wrap">
+          <div class="mini-bar" id="ram-bar"></div>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Temperature</span>
+          <span class="kpi-data" id="health-temp">—</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Camera</span>
+          <span class="kpi-data" id="health-cam">—</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">FPS</span>
+          <span class="kpi-data" id="health-fps">—</span>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="kpi-card" id="card-stats">
+        <div class="kpi-header">
+          <span class="kpi-icon">📊</span>
+          <span class="kpi-title">Session Stats</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Inspections</span>
+          <span class="kpi-data" id="stat-inspections">0</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Compliance Rate</span>
+          <span class="kpi-data" id="stat-compliance">—</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Total Alerts</span>
+          <span class="kpi-data" id="stat-alerts">0</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Critical Alerts</span>
+          <span class="kpi-data text-critical" id="stat-critical">0</span>
+        </div>
+        <div class="kpi-row">
+          <span class="kpi-sub">Hazard Markers</span>
+          <span class="kpi-data" id="stat-hazards">0</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════ ALERT FEED ════════════════════ -->
+    <section class="panel" id="alert-panel">
+      <div class="panel-header">
+        <h2 class="panel-title">🚨 Live Alert Feed</h2>
+        <button class="btn-small" id="clear-alerts-btn">Clear</button>
+      </div>
+      <div class="alert-feed" id="alert-feed">
+        <div class="alert-placeholder">Waiting for alerts…</div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ INSPECTION HISTORY ═══════════ -->
+    <section class="panel" id="history-panel">
+      <div class="panel-header">
+        <h2 class="panel-title">📋 Inspection History</h2>
+        <button class="btn-small" id="refresh-history-btn">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table" id="history-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Object</th>
+              <th>Reflectivity</th>
+              <th>Category</th>
+              <th>IRC</th>
+              <th>Lighting</th>
+              <th>Distance (m)</th>
+              <th>Latitude</th>
+              <th>Longitude</th>
+            </tr>
+          </thead>
+          <tbody id="history-body">
+            <tr><td colspan="9" class="text-center muted">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ═══════════════ MAP PANEL ═════════════════════ -->
+    <section class="panel" id="map-panel">
+      <div class="panel-header">
+        <h2 class="panel-title">🗺️ Hazard Map</h2>
+        <a id="maps-link" href="#" target="_blank" class="btn-small">Open in Maps</a>
+      </div>
+      <div class="map-embed-wrap">
+        <iframe
+          id="map-iframe"
+          title="SafePath Hazard Map"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=77.1,28.5,77.3,28.7&amp;layer=mapnik"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════ FOOTER ═══════════════════ -->
+  <footer class="site-footer">
+    <p>SafePath AI v{{ version }} &mdash; NHAI Road Safety Monitoring Platform</p>
+    <p class="muted">Designed for deployment on Raspberry Pi 4 / NVIDIA Jetson Nano</p>
+  </footer>
+
+  <script src="/static/dashboard.js"></script>
+  <script>
+    // Inject server-side config into JS
+    window.SAFEPATH_TOKEN = "{{ api_token }}";
+  </script>
+</body>
+</html>

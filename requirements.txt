@@ -1,0 +1,35 @@
+# SafePath AI — Python Dependencies
+# ====================================
+# Install with:  pip install -r requirements.txt
+#
+# Minimum Python version: 3.10
+# Target hardware: Raspberry Pi 4 / NVIDIA Jetson Nano
+# ====================================
+
+# ── Computer Vision & AI ──────────────────────────────────────────────────────
+opencv-python>=4.9.0.80             # Full OpenCV with GUI (cv2.imshow) — use opencv-python-headless on Pi/Jetson
+numpy>=1.24.0
+
+# ── Web Dashboard ─────────────────────────────────────────────────────────────
+flask>=3.0.0
+flask-socketio>=5.3.6
+simple-websocket>=1.0.0             # WebSocket transport for Flask-SocketIO
+
+# ── GPS ───────────────────────────────────────────────────────────────────────
+pyserial>=3.5
+pynmea2>=1.19.0
+
+# ── Hardware Sensors (I2C — Raspberry Pi) ────────────────────────────────────
+smbus2>=0.4.3                       # BH1750 lux sensor
+# RPi.GPIO>=0.7.1                   # GPIO — uncomment on Raspberry Pi
+
+# ── System Monitoring ─────────────────────────────────────────────────────────
+psutil>=5.9.0
+
+# ── HTTP (Google Maps API) ────────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Optional ─────────────────────────────────────────────────────────────────
+# pyttsx3>=2.90                     # Text-to-speech alerts (uncomment to enable)
+# python-dotenv>=1.0.0             # .env file config loading
+# ultralytics>=8.0.0               # YOLOv8 model export/training (optional)
